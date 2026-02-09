@@ -1,5 +1,7 @@
 # Project REM: Anti-Gravity Memory Prototype
 
+![Dream State Visualization](dream_state.png)
+
 This is the "Dirty Prototype" for **Project REM**, an experimental memory consolidation engine that uses an "Anti-Gravity" algorithm to prevent Model Collapse in AI systems.
 
 ## The Concept
